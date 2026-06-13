@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help, licensing, or a private question
+    url: mailto:support@nullreport.app
+    about: For support, billing, or anything you would rather not post publicly.
+  - name: Documentation
+    url: https://docs.nullreport.app
+    about: Setup guides, template syntax, and how-tos.
